@@ -1,0 +1,53 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int edad = 18;
+        string nombreFijo = "Juan";
+        string apellidoFijo = "Cedeño";
+
+        Console.WriteLine("Tu edad es: " + edad);
+        Console.WriteLine("Tu nombre es: " + nombreFijo);
+        Console.WriteLine("Tu apellido es: " + apellidoFijo);
+
+        Console.Write("Escriba tu fecha de nacimiento (dd/mm/aaaa): ");
+        DateTime fechaNacimiento = DateTime.Parse(Console.ReadLine());
+        Console.WriteLine("Tu fecha es: " + fechaNacimiento.ToShortDateString());
+
+        Console.Write("Escriba su nombre: ");
+        string nombre = Console.ReadLine();
+        Console.WriteLine("HOLA COMO ESTAS " + nombre);
+
+        Console.Write("Escriba su apellido: ");
+        string apellido = Console.ReadLine();
+        Console.WriteLine("SU es Apellido: " + apellido);
+
+        // TABLA DE MULTIPLICAR
+        Console.Write("Digita el numero: ");
+        int numero = int.Parse(Console.ReadLine());
+
+        for (int i = 1; i <= 10; i++)
+        {
+            Console.WriteLine($"{numero} x {i} = {numero * i}");
+        }
+
+        // AREA DEL RECTANGULO
+        Console.Write("Ingrese la base del rectangulo: ");
+        double baseRect = double.Parse(Console.ReadLine());
+
+        Console.Write("Ingrese la altura del rectangulo: ");
+        double altura = double.Parse(Console.ReadLine());
+
+        double area = CalcularAreaRectangulo(baseRect, altura);
+
+        Console.WriteLine("El area del rectangulo es: " + area);
+    }
+
+   
+    static double CalcularAreaRectangulo(double baseRect, double altura)
+    {
+        return baseRect * altura;
+    }
+}
